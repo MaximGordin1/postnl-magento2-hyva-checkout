@@ -1,0 +1,30 @@
+@source "../**/*.phtml";
+@source "./components/**/*.css";
+
+@import "./components/billing.css";
+@import "./components/postnl-button.css";
+@import "./components/shipping.css";
+
+@utility bg-postnl-gray-darker {
+    background-color: #27324C;
+}
+
+@utility bg-postnl-orange-primary {
+    background-color: #F56900;
+}
+
+@utility bg-postnl-orange-darker {
+    background-color: #ED7000;
+}
+
+@utility border-postnl-gray-lighter {
+    border-color: #D4D9E3;
+}
+
+@utility border-postnl-orange {
+    border-color: #FF8D00;
+}
+
+@utility text-postnl-gray-dark {
+    color: #515165;
+}

@@ -3,7 +3,7 @@
 }
 
 .cart-summary .postnl-flex-wrapper {
-    @apply pb-6;
+    @apply mt-6 pb-6;
 }
 
 .hyva_checkout-index-index .postnl-flex-wrapper {

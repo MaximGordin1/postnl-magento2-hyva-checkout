@@ -43,7 +43,7 @@ $fillInUrl = $escaper->escapeUrl($viewModel->getFillInUrl());
             <div class="postnl-flex-wrapper" id="postnl-component">
                 <div class="button--postnl-container" x-show="isVisible">
                     <button id="postnl-login-button" class="w-full min-h-[35px] max-h-[60px] bg-postnl-orange-primary text-white flex items-center justify-center gap-3 px-2 py-3 rounded-lg font-semibold text-lg cursor-pointer hover:shadow-lg hover:bg-postnl-orange-darker focus:bg-postnl-orange-darker" aria-label="<?= $escaper->escapeHtmlAttr(__('Fill in with PostNL.')) ?>" type="button" x-on:click="handleClick" :disabled="isDisabled">
-                        <span id="postnl-login-button__text" class="w-full flex justify-center items-center gap-2 font-semibold opacity-1 transition-colors duration-200">
+                        <span id="postnl-login-button__text" class="w-full flex justify-center items-center gap-2 font-semibold transition-colors duration-200">
                             <span id="postnl-login-button__first-text" class="align-middle">
                                 <img loading="lazy" id="postnl-logo" src="<?= $block->getViewFileUrl('PostNL_HyvaCheckout::images/postnl-logo.png') ?>" alt="PostNL" width="40" height="40"/>
                             </span>
